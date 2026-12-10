@@ -27,3 +27,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): small field, so the line had
+# to dodge the brief's own examples. Victorian-widow drama cut off by a gate
+# code does that; 110/140 chars, kept.
